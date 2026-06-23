@@ -230,7 +230,7 @@ async function main() {
       slug: "about",
       title: "About the studio",
       content:
-        "## We are a small studio with a big appetite for light.\n\nAperture is an independent photography and film studio. We work with brands, magazines and people who care about how things look — and how they feel.\n\nFounded in 2019, we've shot campaigns across three continents, but our favourite work still happens close to home, in the studio, chasing a single beam of afternoon light.\n\n### What we do\n\n- Commercial photography\n- Brand & lifestyle film\n- Portraiture\n- Editorial & magazine work\n- Art direction\n\n### How we work\n\nSmall crews. Real relationships. No two projects the same.",
+        "## We are a small studio with a big appetite for light.\n\nCanvasFolio is an independent photography and film studio. We work with brands, magazines and people who care about how things look — and how they feel.\n\nFounded in 2019, we've shot campaigns across three continents, but our favourite work still happens close to home, in the studio, chasing a single beam of afternoon light.\n\n### What we do\n\n- Commercial photography\n- Brand & lifestyle film\n- Portraiture\n- Editorial & magazine work\n- Art direction\n\n### How we work\n\nSmall crews. Real relationships. No two projects the same.",
       seoTitle: "About — our photography & film studio",
       seoDescription:
         "Learn about our independent photography and film studio, our story, and the work we love to make.",

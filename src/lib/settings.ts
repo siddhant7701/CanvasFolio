@@ -54,12 +54,12 @@ export type SiteSettings = {
 };
 
 export const DEFAULT_SETTINGS: SiteSettings = {
-  siteName: "Aperture Studio",
+  siteName: "CanvasFolio",
   tagline: "Photography & Film",
-  logoText: "APERTURE",
+  logoText: "CANVASFOLIO",
   logoUrl: "",
   faviconUrl: "",
-  contactEmail: "hello@aperture.studio",
+  contactEmail: "hello@canvasfolio.com",
   phone: "+1 (555) 012-3456",
   address: "Brooklyn, New York",
   footerText: "Crafting visual stories worth remembering.",
@@ -72,8 +72,8 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     x: "",
   },
   seo: {
-    titleTemplate: "%s — Aperture Studio",
-    defaultTitle: "Aperture Studio — Photography & Film",
+    titleTemplate: "%s — CanvasFolio",
+    defaultTitle: "CanvasFolio — Photography & Film Studio",
     defaultDescription:
       "An independent photography and film studio crafting bold visual stories for brands and people.",
     defaultOgImage: "",
@@ -89,7 +89,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
       "An independent photography & film studio for brands, artists and the curious.",
     heroImage: "",
     aboutBlurb:
-      "Aperture is a small studio with a big appetite for light, story and craft. We shoot stills and motion for clients who care about how things look — and how they feel.",
+      "CanvasFolio is a small studio with a big appetite for light, story and craft. We shoot stills and motion for clients who care about how things look — and how they feel.",
     ctaTitle: "Have a project in mind?",
     ctaText: "Tell us what you're dreaming up. We reply to every message.",
   },

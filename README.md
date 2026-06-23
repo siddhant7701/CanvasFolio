@@ -1,4 +1,4 @@
-# Studio — Photography & Film Website + CMS
+# CanvasFolio — Photography & Film Website + CMS
 
 A fully dynamic, mobile‑first website for a photography/film studio, with a complete
 admin panel where **everything is editable**: portfolio work, blog/journal, pages,
