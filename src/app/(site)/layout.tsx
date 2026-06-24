@@ -1,12 +1,8 @@
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
-import ThemeSwitcher from "@/components/site/ThemeSwitcher";
 import CursorGlow from "@/components/site/CursorGlow";
 import JsonLd from "@/components/JsonLd";
 import { getSettings } from "@/lib/settings";
-
-// Applies a visitor's locally-chosen theme before paint (no flash).
-const themeBootstrap = `(function(){try{var t=localStorage.getItem('studio-theme');if(t){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();`;
 
 export default async function SiteLayout({
   children,
@@ -30,13 +26,11 @@ export default async function SiteLayout({
 
   return (
     <>
-      <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
       <JsonLd data={orgLd} />
       <CursorGlow />
       <Header logoText={settings.logoText || settings.siteName} logoUrl={settings.logoUrl} items={settings.nav.header} />
       <main className="flex-1">{children}</main>
       <Footer settings={settings} />
-      <ThemeSwitcher />
     </>
   );
 }
